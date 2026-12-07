@@ -1,0 +1,23 @@
+	Command being timed: "python main_text.py --dataset swahili --data_dir /work/data --all_test --all_train --compressor gzip --k 2 --output_dir /work/work/swahili --record --para"
+	User time (seconds): 49334.89
+	System time (seconds): 180.87
+	Percent of CPU this job got: 548%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:30:25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1101956
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 6375
+	Minor (reclaiming a frame) page faults: 66791235
+	Voluntary context switches: 1315654
+	Involuntary context switches: 1019808
+	Swaps: 0
+	File system inputs: 1018024
+	File system outputs: 2778912
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

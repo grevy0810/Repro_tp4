@@ -2,3 +2,223 @@ Downloading and preparing dataset None/swahili_news to /work/cache/huggingface/d
 Dataset parquet downloaded and prepared to /work/cache/huggingface/datasets/parquet/swahili_news-84242a4eba787275/0.0.0/14a00e99c0d15a23649d0db8944380ac81082d4b021f398733dd84f3a6c569a7. Subsequent calls will reuse this data.
 from 0 to 100
 compressor=gzip
+spent: 131.19120740890503
+from 100 to 200
+compressor=gzip
+spent: 128.48488116264343
+from 200 to 300
+compressor=gzip
+spent: 126.81243109703064
+from 300 to 400
+compressor=gzip
+spent: 118.10301899909973
+from 400 to 500
+compressor=gzip
+spent: 134.11765551567078
+from 500 to 600
+compressor=gzip
+spent: 127.62771773338318
+from 600 to 700
+compressor=gzip
+spent: 122.22830986976624
+from 700 to 800
+compressor=gzip
+spent: 125.35228085517883
+from 800 to 900
+compressor=gzip
+spent: 124.71247148513794
+from 900 to 1000
+compressor=gzip
+spent: 122.12052869796753
+from 1000 to 1100
+compressor=gzip
+spent: 122.97967481613159
+from 1100 to 1200
+compressor=gzip
+spent: 124.9670238494873
+from 1200 to 1300
+compressor=gzip
+spent: 121.05471229553223
+from 1300 to 1400
+compressor=gzip
+spent: 120.7906322479248
+from 1400 to 1500
+compressor=gzip
+spent: 124.19094347953796
+from 1500 to 1600
+compressor=gzip
+spent: 124.4577124118805
+from 1600 to 1700
+compressor=gzip
+spent: 120.2850067615509
+from 1700 to 1800
+compressor=gzip
+spent: 119.20888781547546
+from 1800 to 1900
+compressor=gzip
+spent: 121.76829266548157
+from 1900 to 2000
+compressor=gzip
+spent: 115.10018968582153
+from 2000 to 2100
+compressor=gzip
+spent: 123.85727787017822
+from 2100 to 2200
+compressor=gzip
+spent: 122.74287056922913
+from 2200 to 2300
+compressor=gzip
+spent: 123.86294889450073
+from 2300 to 2400
+compressor=gzip
+spent: 118.94637656211853
+from 2400 to 2500
+compressor=gzip
+spent: 122.91523742675781
+from 2500 to 2600
+compressor=gzip
+spent: 115.72556757926941
+from 2600 to 2700
+compressor=gzip
+spent: 120.54778814315796
+from 2700 to 2800
+compressor=gzip
+spent: 123.6364016532898
+from 2800 to 2900
+compressor=gzip
+spent: 117.83287501335144
+from 2900 to 3000
+compressor=gzip
+spent: 117.05943131446838
+from 3000 to 3100
+compressor=gzip
+spent: 130.11988711357117
+from 3100 to 3200
+compressor=gzip
+spent: 117.84711360931396
+from 3200 to 3300
+compressor=gzip
+spent: 123.15619945526123
+from 3300 to 3400
+compressor=gzip
+spent: 126.15796422958374
+from 3400 to 3500
+compressor=gzip
+spent: 115.11844205856323
+from 3500 to 3600
+compressor=gzip
+spent: 123.3413872718811
+from 3600 to 3700
+compressor=gzip
+spent: 127.14937281608582
+from 3700 to 3800
+compressor=gzip
+spent: 124.47598457336426
+from 3800 to 3900
+compressor=gzip
+spent: 120.26432514190674
+from 3900 to 4000
+compressor=gzip
+spent: 125.585280418396
+from 4000 to 4100
+compressor=gzip
+spent: 118.98044419288635
+from 4100 to 4200
+compressor=gzip
+spent: 119.49573087692261
+from 4200 to 4300
+compressor=gzip
+spent: 127.67248439788818
+from 4300 to 4400
+compressor=gzip
+spent: 127.2258768081665
+from 4400 to 4500
+compressor=gzip
+spent: 124.69762325286865
+from 4500 to 4600
+compressor=gzip
+spent: 116.83423495292664
+from 4600 to 4700
+compressor=gzip
+spent: 127.68358993530273
+from 4700 to 4800
+compressor=gzip
+spent: 125.29394006729126
+from 4800 to 4900
+compressor=gzip
+spent: 121.32567405700684
+from 4900 to 5000
+compressor=gzip
+spent: 118.23677062988281
+from 5000 to 5100
+compressor=gzip
+spent: 129.60515141487122
+from 5100 to 5200
+compressor=gzip
+spent: 113.39490628242493
+from 5200 to 5300
+compressor=gzip
+spent: 125.65589189529419
+from 5300 to 5400
+compressor=gzip
+spent: 123.81313467025757
+from 5400 to 5500
+compressor=gzip
+spent: 123.71245837211609
+from 5500 to 5600
+compressor=gzip
+spent: 121.75206875801086
+from 5600 to 5700
+compressor=gzip
+spent: 117.06868577003479
+from 5700 to 5800
+compressor=gzip
+spent: 123.785884141922
+from 5800 to 5900
+compressor=gzip
+spent: 124.24169707298279
+from 5900 to 6000
+compressor=gzip
+spent: 123.84780669212341
+from 6000 to 6100
+compressor=gzip
+spent: 117.54887127876282
+from 6100 to 6200
+compressor=gzip
+spent: 128.80489253997803
+from 6200 to 6300
+compressor=gzip
+spent: 124.80328440666199
+from 6300 to 6400
+compressor=gzip
+spent: 122.75448322296143
+from 6400 to 6500
+compressor=gzip
+spent: 123.2189404964447
+from 6500 to 6600
+compressor=gzip
+spent: 117.5512764453888
+from 6600 to 6700
+compressor=gzip
+spent: 126.20263910293579
+from 6700 to 6800
+compressor=gzip
+spent: 121.31069731712341
+from 6800 to 6900
+compressor=gzip
+spent: 120.77447581291199
+from 6900 to 7000
+compressor=gzip
+spent: 120.73831629753113
+from 7000 to 7100
+compressor=gzip
+spent: 120.39635968208313
+from 7100 to 7200
+compressor=gzip
+spent: 123.87084937095642
+from 7200 to 7300
+compressor=gzip
+spent: 117.07069158554077
+from 7300 to 7400
+compressor=gzip
+spent: 46.56041717529297
