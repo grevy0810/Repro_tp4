@@ -87,7 +87,7 @@ R8, R52 and Ohsumed are not downloaded by the code
 
    Expected running time on 8 cores (the original code uses 6 processes): KirundiNews
    3 min, DengueFilipino 2.5 min (`filipino_2023`) and 20 s (`filipino_2024`),
-   KinyarwandaNews about 1 h, SwahiliNews *TODO*.
+   KinyarwandaNews 57 min, SwahiliNews *TODO*.
 
 4. **Automation (bonus)**
    - [.github/workflows/reproduce.yml](.github/workflows/reproduce.yml) builds the image,
@@ -104,7 +104,7 @@ in [results/summary.md](results/summary.md).
 
 | Result (table/figure of the paper) | Original | Reproduced | Comment |
 |------------------------------------|----------|------------|---------|
-| Table 5, KinyarwandaNews, gzip, Full | 0.891 | *pending* | |
+| Table 5, KinyarwandaNews, gzip, Full | 0.891 | 0.891 | Reproduced exactly (Schutte: 0.891). Real kNN: k=1 0.835 (Schutte: 0.835), below BERT (0.838); k=3 0.843, slightly above BERT. |
 | Table 5, KirundiNews, gzip, Full | 0.905 | 0.906 | Reproduced (Schutte also gets 0.906). |
 | Table 5, DengueFilipino, gzip, Full (test = train, as in 2023) | 0.998 | 1.000 | Reproduced (Schutte: 1.000). The 0.002 gap is not explained. |
 | Table 5, DengueFilipino, gzip, Full (real test set) | 0.998 | 0.945 | Same code on the 500-row test set that Table 1 describes. |
