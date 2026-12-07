@@ -1,0 +1,4 @@
+Downloading and preparing dataset None/swahili_news to /work/cache/huggingface/datasets/parquet/swahili_news-84242a4eba787275/0.0.0/14a00e99c0d15a23649d0db8944380ac81082d4b021f398733dd84f3a6c569a7...
+Dataset parquet downloaded and prepared to /work/cache/huggingface/datasets/parquet/swahili_news-84242a4eba787275/0.0.0/14a00e99c0d15a23649d0db8944380ac81082d4b021f398733dd84f3a6c569a7. Subsequent calls will reuse this data.
+from 0 to 100
+compressor=gzip

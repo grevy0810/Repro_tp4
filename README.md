@@ -210,8 +210,7 @@ The claim that gzip beats BERT does not hold up:
 
 ## AI usage statement
 
-*TODO: the published instructions say Steps 1 and 2 are AI-free; we were told orally
-that AI could be used for every step. State here what was actually done.*
+*TODO: *
 
 | Tool and model | Used for | What you checked |
 |----------------|----------|------------------|
