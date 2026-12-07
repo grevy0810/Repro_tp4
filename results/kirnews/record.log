@@ -1,0 +1,32 @@
+Downloading and preparing dataset kinnews_kirnews/kirnews_cleaned to /work/cache/huggingface/datasets/kinnews_kirnews/kirnews_cleaned/0.0.0/f51a8e4cd08b53f8b08510bbb9d07edc38e9cd7032ffaea2216952be87f35050...
+Dataset kinnews_kirnews downloaded and prepared to /work/cache/huggingface/datasets/kinnews_kirnews/kirnews_cleaned/0.0.0/f51a8e4cd08b53f8b08510bbb9d07edc38e9cd7032ffaea2216952be87f35050. Subsequent calls will reuse this data.
+from 0 to 100
+compressor=gzip
+spent: 18.45555830001831
+from 100 to 200
+compressor=gzip
+spent: 19.14195418357849
+from 200 to 300
+compressor=gzip
+spent: 18.92249321937561
+from 300 to 400
+compressor=gzip
+spent: 19.857702016830444
+from 400 to 500
+compressor=gzip
+spent: 18.054253339767456
+from 500 to 600
+compressor=gzip
+spent: 18.680959463119507
+from 600 to 700
+compressor=gzip
+spent: 17.954627752304077
+from 700 to 800
+compressor=gzip
+spent: 18.11828899383545
+from 800 to 900
+compressor=gzip
+spent: 18.583946228027344
+from 900 to 1000
+compressor=gzip
+spent: 4.4957146644592285

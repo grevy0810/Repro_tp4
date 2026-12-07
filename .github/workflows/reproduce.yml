@@ -1,0 +1,49 @@
+# Builds the reproduction image and reproduces the fast runs (KirundiNews and both
+# DengueFilipino variants, ~6 min on a GitHub runner). KinyarwandaNews and SwahiliNews
+# take hours and can be started by hand with the "runs" input.
+name: Reproduce
+
+on:
+  push:
+    paths: ["Dockerfile", "constraints-2023.txt", "scripts/**", ".github/workflows/reproduce.yml"]
+  workflow_dispatch:
+    inputs:
+      runs:
+        description: "Runs to reproduce (space separated)"
+        default: "kirnews filipino_2023 filipino_2024"
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the image
+        run: docker build -t gzip-repro .
+
+      - name: Run the reproduction
+        run: |
+          docker run --rm -u "$(id -u):$(id -g)" -v "$PWD:/work" gzip-repro \
+            bash scripts/run_all.sh ${{ github.event.inputs.runs || 'kirnews filipino_2023 filipino_2024' }}
+
+      - name: Check the paper's numbers are reproduced
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          expected = {"kirnews": 0.906, "filipino_2023": 1.000}
+          for run, value in expected.items():
+              path = f"results/{run}/scores.json"
+              if os.path.exists(path):
+                  got = json.load(open(path))["paper_top2_default_argsort"]
+                  print(run, got)
+                  assert abs(got - value) < 0.001, (run, got, value)
+          EOF
+
+      - name: Show the summary
+        run: cat results/summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results
+          path: results/

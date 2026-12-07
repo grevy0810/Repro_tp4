@@ -1,0 +1,96 @@
+from 0 to 100
+compressor=gzip
+spent: 4.320476055145264
+from 100 to 200
+compressor=gzip
+spent: 4.273575067520142
+from 200 to 300
+compressor=gzip
+spent: 4.39501428604126
+from 300 to 400
+compressor=gzip
+spent: 4.33032751083374
+from 400 to 500
+compressor=gzip
+spent: 4.278811931610107
+from 500 to 600
+compressor=gzip
+spent: 4.399746894836426
+from 600 to 700
+compressor=gzip
+spent: 4.279200792312622
+from 700 to 800
+compressor=gzip
+spent: 4.735029697418213
+from 800 to 900
+compressor=gzip
+spent: 4.890934944152832
+from 900 to 1000
+compressor=gzip
+spent: 4.387676000595093
+from 1000 to 1100
+compressor=gzip
+spent: 4.358871698379517
+from 1100 to 1200
+compressor=gzip
+spent: 4.309990882873535
+from 1200 to 1300
+compressor=gzip
+spent: 4.2507853507995605
+from 1300 to 1400
+compressor=gzip
+spent: 4.439586162567139
+from 1400 to 1500
+compressor=gzip
+spent: 4.48358941078186
+from 1500 to 1600
+compressor=gzip
+spent: 4.446470737457275
+from 1600 to 1700
+compressor=gzip
+spent: 4.335748910903931
+from 1700 to 1800
+compressor=gzip
+spent: 4.401883125305176
+from 1800 to 1900
+compressor=gzip
+spent: 4.414512395858765
+from 1900 to 2000
+compressor=gzip
+spent: 4.629747629165649
+from 2000 to 2100
+compressor=gzip
+spent: 4.267682790756226
+from 2100 to 2200
+compressor=gzip
+spent: 4.276700019836426
+from 2200 to 2300
+compressor=gzip
+spent: 4.218979120254517
+from 2300 to 2400
+compressor=gzip
+spent: 4.66301703453064
+from 2400 to 2500
+compressor=gzip
+spent: 4.537856578826904
+from 2500 to 2600
+compressor=gzip
+spent: 4.9681618213653564
+from 2600 to 2700
+compressor=gzip
+spent: 5.0867040157318115
+from 2700 to 2800
+compressor=gzip
+spent: 4.350957155227661
+from 2800 to 2900
+compressor=gzip
+spent: 4.457301378250122
+from 2900 to 3000
+compressor=gzip
+spent: 4.3302085399627686
+from 3000 to 3100
+compressor=gzip
+spent: 4.280195474624634
+from 3100 to 3200
+compressor=gzip
+spent: 3.496159791946411

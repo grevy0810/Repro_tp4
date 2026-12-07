@@ -1,0 +1,23 @@
+	Command being timed: "python main_text.py --dataset filipino --data_dir /work/data/filipino_2024 --all_test --all_train --compressor gzip --k 2 --output_dir /work/work/filipino_2024 --record --para"
+	User time (seconds): 90.43
+	System time (seconds): 0.97
+	Percent of CPU this job got: 486%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 312064
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 453
+	Minor (reclaiming a frame) page faults: 118270
+	Voluntary context switches: 3789
+	Involuntary context switches: 6341
+	Swaps: 0
+	File system inputs: 111952
+	File system outputs: 17304
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

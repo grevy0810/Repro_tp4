@@ -1,0 +1,12 @@
+from 0 to 100
+compressor=gzip
+spent: 4.884937047958374
+from 100 to 200
+compressor=gzip
+spent: 4.420431137084961
+from 200 to 300
+compressor=gzip
+spent: 4.325726270675659
+from 300 to 400
+compressor=gzip
+spent: 2.1422221660614014
