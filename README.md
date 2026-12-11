@@ -263,5 +263,5 @@ The claim that gzip beats BERT on low-resource languages does not hold up:
 
 | Tool and model | Used for | What you checked |
 |----------------|----------|------------------|
-| Claude Code (Claude Opus 5.5) | Explanation of the paper and of reproduce vs. replicate (Steps 1–2 support) | *TODO* |
-| Claude Code (Claude Opus 5.5) | Step 3: Dockerfile, scripts in `scripts/`, checking the Hugging Face history of the datasets, first draft of the reproduction sections of this README | *TODO: what the group reviewed and re-ran* |
+| | | |
+| | | |
